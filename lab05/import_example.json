@@ -1,0 +1,8 @@
+[
+  {"date": "2016-07-01", "amount_in_kopecks": 12550, "category": "food", "description": "meat"},
+  {"date": "2020-03-03", "amount_in_kopecks": 2000, "category": "transport", "description": "transport"},
+  {"date": "2021-01-02", "amount_in_kopecks": 12550, "category": "study", "description": "books"},
+  {"date": "2005-09-11", "amount_in_kopecks": 500000, "category": "food", "description": "seafood"},
+  {"date": "2009-12-31", "amount_in_kopecks": 20500, "category": "transport", "description": "taxi"},
+  {"date": "2021-04-03", "amount_in_kopecks": 13330, "category": "study", "description": "english"}
+]
